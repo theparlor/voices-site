@@ -2,16 +2,21 @@
 
 - Status: complete
 - Provider/agent: claude
-- Objective: 
+- Objective: correct the page wording to the measured account of the product, and remove the dash and arrow glyphs from the page (backfilled 2026-12-16 from commits `3738e2d` and `6d94859`; the session left these lines blank)
 - Worktree and branch: `../voices-site-wt-2026-11-23-site-wording-2026-11-23`, `agent/claude/2026-11-23-site-wording-2026-11-23`
-- Base and head commits: base `b3f423a`; head recorded at merge.
+- Base and head commits: base `b3f423a`; head `6d94859` (commits `3738e2d`, then `6d94859`)
 - Owned paths: `index.html`
-- Changed paths:
-- Canonical inputs:
-- Generated outputs:
-- External reads:
+- Changed paths: `index.html` (39 lines changed in `3738e2d`, 1 line added in `6d94859`)
+- Canonical inputs: the product repo at `Core/products/voices/` is the source for what the page may claim
+- Generated outputs: none
+- External reads: none recorded
 - External writes: none
-- Checks and results:
+- Checks and results: not recorded by the session. Read back on 2026-12-16: `index.html` at HEAD holds 0 em dash, en dash, arrow or ellipsis characters and 0 of their HTML character references, and still carries the `noindex, nofollow` robots tag
 - Decisions made:
-- Unresolved risks or decisions:
-- Safest next action:
+  - The status banner now says what is true of the page: "unlisted: public page, search engines asked to stay away". It used to say "not public, not indexed". The footer changed the same way ("unlisted, not private"). The words "built, used," left the banner.
+  - The count in "the other twenty-two implements" was removed; the line now reads "the other implements".
+  - Every em dash and arrow, literal or as an HTML character reference, was replaced with a colon, a comma, a period or the word "to", in the page text, the diagram captions and the code comments. The arrows on the link labels ("All products", "Behind the veil", "See the operating model", "See the overhead view") were dropped.
+  - `6d94859`: at phone width (600px and under) each diagram scrolls sideways inside its own box and keeps a minimum width of 600px, so its labels stay readable.
+- Signal: none, wording correction only
+- Unresolved risks or decisions: none recorded
+- Safest next action: keep the corrected wording. Do not put back "not public", the count of implements, or a dash or arrow glyph.

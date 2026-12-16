@@ -1,0 +1,17 @@
+{
+  "id": "2026-12-16-claude-fleet-standards-2026-12-16",
+  "provider": "claude",
+  "status": "complete",
+  "branch": "agent/claude/2026-12-16-fleet-standards-2026-12-16",
+  "worktree": "../voices-site-wt-2026-12-16-fleet-standards-2026-12-16",
+  "base_commit": "5e9fa19",
+  "objective": "Root CONTEXT.md with the product class declaration, README em dash removed and frontmatter added, 2026-11-23 handoff backfilled from its commits",
+  "owned_paths": [
+    "CONTEXT.md",
+    "README.md",
+    ".agents/handoffs"
+  ],
+  "started": "2026-12-16T13:19:21-05:00",
+  "handoff": ".agents/handoffs/2026-12-16-claude-fleet-standards-2026-12-16.md",
+  "landed": "2026-12-16T13:21:46-05:00"
+}

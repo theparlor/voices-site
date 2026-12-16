@@ -1,0 +1,22 @@
+# Agent handoff: fleet-standards-2026-12-16
+
+- Status: complete
+- Provider/agent: claude
+- Objective: Root CONTEXT.md with the product class declaration, README em dash removed and frontmatter added, 2026-11-23 handoff backfilled from its commits
+- Worktree and branch: `../voices-site-wt-2026-12-16-fleet-standards-2026-12-16`, `agent/claude/2026-12-16-fleet-standards-2026-12-16`
+- Base and head commits: base `5e9fa19`; head recorded at merge.
+- Owned paths: `CONTEXT.md`, `README.md`, `.agents/handoffs`
+- Changed paths: `CONTEXT.md` (new), `README.md`, `.agents/handoffs/2026-11-23-claude-site-wording-2026-11-23.md`, this handoff
+- Canonical inputs: the fleet bar of 2026-12-16 (session kit 49); `cast-site/CONTEXT.md` as the pattern for a site repo's index and class declaration; `lodestone-site/README.md` as the pattern for README frontmatter; commits `3738e2d` and `6d94859` for the backfill
+- Generated outputs: none
+- External reads: the sibling site repos named above and the harness discipline spec, read only
+- External writes: none
+- Checks and results: `agent_repo_audit.py --check` exit 0; `portability-check` exit 0; `secret-push-check --range HEAD` exit 0; glyph scan of `CONTEXT.md`, `README.md` and both handoffs finds 0 banned characters; `CONTEXT.md` names every tracked top-level file and folder
+- Decisions made:
+  - The repo is declared `document-shaped`, with tests partial and observability, tracing and dashboards waivered, each with its reason in `CONTEXT.md`. This is the record that makes those items not applicable here.
+  - The README status line said "noindex / not public". The repo and the page are public, and the page itself was corrected to "unlisted" on 2026-11-23, so the README now says the same.
+  - No ladder rungs are typed into frontmatter. The post-commit hook's classifier rates each commit's files in a git note.
+  - No site lint was added. `CONTEXT.md` says so plainly, so the "partial" for tests does not claim a check that does not exist.
+- Signal: none, index and declaration only; no change to what the page says
+- Unresolved risks or decisions: the README still names an internal decision number and private paths on a public repo, as the sibling site READMEs do. Whether public READMEs should carry those is a fleet-wide call, not made here.
+- Safest next action: none needed. If a lint for the robots tag and glyphs is wanted, copy `tools/site_lint.py` and its test from `parallax-site` and add it as a `pre_land` entry.
